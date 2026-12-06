@@ -1,0 +1,6 @@
+{
+  "name": "Ecoenergia",
+  "description": "Protótipo interativo do Ecoenergia com calculadora de consumo, monitoramento, jogos e quizzes ecológicos, recompensas e ranking geral, e atendimento inteligente com chatbot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@layer utilities {
+  /* Retro green 3D title text effect matching the screenshots */
+  .eco-3d-text {
+    color: #0c6b37;
+    font-weight: 900;
+    letter-spacing: -0.02em;
+    text-shadow: 
+      2px 2px 0px #3db22a,
+      3px 3px 0px #218c11,
+      4px 4px 0px #0b572a;
+  }
+
+  /* Subtitle Badge Pill style */
+  .eco-badge-pill {
+    background-color: #61e03b;
+    color: #083c1e;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    border-radius: 9999px;
+    box-shadow: 0px 4px 0px #319717;
+  }
+
+  /* Menu Pill Buttons matching screenshots */
+  .eco-pill-btn {
+    background-color: #61e03b;
+    color: #07381c;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    border-radius: 9999px;
+    box-shadow: 0px 5px 0px #329618;
+    transition: all 0.15s ease-in-out;
+  }
+
+  .eco-pill-btn:hover {
+    background-color: #6ef246;
+    transform: translateY(-2px);
+    box-shadow: 0px 7px 0px #329618;
+  }
+
+  .eco-pill-btn:active {
+    transform: translateY(3px);
+    box-shadow: 0px 2px 0px #329618;
+  }
+
+  /* Secondary action button style */
+  .eco-secondary-btn {
+    background-color: #ffffff;
+    color: #083c1e;
+    border: 2px solid #61e03b;
+    font-weight: 700;
+    border-radius: 9999px;
+    box-shadow: 0px 4px 0px #b2e6a1;
+    transition: all 0.15s ease-in-out;
+  }
+
+  .eco-secondary-btn:hover {
+    background-color: #f3fdf0;
+  }
+}
+
+/* Custom scrollbar for mobile screen container */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(12, 107, 55, 0.2);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(12, 107, 55, 0.4);
+}
